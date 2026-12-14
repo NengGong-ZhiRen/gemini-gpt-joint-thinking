@@ -1,0 +1,10 @@
+# Temporary run outputs and status files
+*.tmp.*
+*.status.json
+*.raw.jsonl
+scratch/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
