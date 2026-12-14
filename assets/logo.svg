@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="leftNode" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="rightNode" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded square frame with ~10% outer margin -->
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#bg)" stroke="#334155" stroke-width="2.5"/>
+  <!-- Cross-examination arcs -->
+  <path d="M 46 47 C 56 32, 72 32, 82 47" fill="none" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round"/>
+  <polygon points="84,49 76,47 81,41" fill="#38BDF8"/>
+  <path d="M 82 81 C 72 96, 56 96, 46 81" fill="none" stroke="#34D399" stroke-width="3.5" stroke-linecap="round"/>
+  <polygon points="44,79 52,81 47,87" fill="#34D399"/>
+  <!-- Center verdict spark -->
+  <circle cx="64" cy="64" r="7" fill="#F8FAFC"/>
+  <circle cx="64" cy="64" r="3.5" fill="#F59E0B"/>
+  <!-- Left AI node (Gemini) -->
+  <circle cx="38" cy="64" r="15" fill="url(#leftNode)"/>
+  <path d="M 38 55 L 40.5 61.5 L 47 64 L 40.5 66.5 L 38 73 L 35.5 66.5 L 29 64 L 35.5 61.5 Z" fill="#FFFFFF"/>
+  <!-- Right AI node (GPT/Codex) -->
+  <circle cx="90" cy="64" r="15" fill="url(#rightNode)"/>
+  <circle cx="90" cy="64" r="6.5" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+  <circle cx="90" cy="64" r="2.2" fill="#FFFFFF"/>
+</svg>
