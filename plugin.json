@@ -1,0 +1,12 @@
+{
+  "name": "gpt-cross-review",
+  "displayName": "Gemini-GPT 联合思考 (GPT Cross-Review)",
+  "version": "2.0.0",
+  "description": "Gemini x GPT joint thinking & dual-AI symmetric blind debate plugin for Antigravity (Gemini Ultra + local OpenAI Codex CLI via ChatGPT Pro subscription). Supports 3 intensities: review, blind R1 -> cross-exam R2 debate, and R3 deep-debate with zero extra API fees.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "用 gpt-cross-review 对我当前的技术方案做一次双盲交叉讨论（普通讨论）",
+    "让 GPT 和 Gemini 深入复核这套电路/架构设计，排查共同盲点并给出最小判别实验",
+    "让 GPT 独立红队快审一下这份实现方案，列出 Blocker 和 Major 风险"
+  ]
+}
