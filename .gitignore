@@ -1,6 +1,7 @@
-# Temporary run outputs and status files
+# Temporary run outputs, logs, and status files
 *.tmp.*
 *.status.json
+*.raw.log
 *.raw.jsonl
 scratch/
 
