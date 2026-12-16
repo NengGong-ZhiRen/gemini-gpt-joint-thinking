@@ -14,10 +14,10 @@
 先用 `codex login status` 确认本机 Codex CLI 已通过 ChatGPT 登录。再在终端运行以下命令安装反重力插件。
 
 ```powershell
-agy plugin install https://github.com/YouRuiHan/gemini-gpt-joint-thinking
+agy plugin install https://github.com/NengGong-ZhiRen/gemini-gpt-joint-thinking
 ```
 
-也可[下载源码](https://github.com/YouRuiHan/gemini-gpt-joint-thinking/archive/refs/heads/main.zip)，单独将 `skills\gpt-cross-review` 复制到 `%USERPROFILE%\.gemini\config\skills\gpt-cross-review`。两种安装方式选一种即可。
+也可[下载源码](https://github.com/NengGong-ZhiRen/gemini-gpt-joint-thinking/archive/refs/heads/main.zip)，单独将 `skills\gpt-cross-review` 复制到 `%USERPROFILE%\.gemini\config\skills\gpt-cross-review`。两种安装方式选一种即可。
 
 在 **Antigravity** 对话中输入
 
@@ -29,7 +29,7 @@ agy plugin install https://github.com/YouRuiHan/gemini-gpt-joint-thinking
 
 需要 [Google Antigravity CLI](https://antigravity.google/docs/getting-started/?tab=cli) 已登录。默认外审型号为 **Gemini Neon Extra High**（`gemini-4-neon-xhigh`）。可指定其他可用型号，默认型号不可用时会提示并停止。
 
-[下载源码](https://github.com/YouRuiHan/gemini-gpt-joint-thinking/archive/refs/heads/main.zip)并解压。在包含 `plugin.json` 的仓库根目录打开 PowerShell，核对脚本后运行以下命令。
+[下载源码](https://github.com/NengGong-ZhiRen/gemini-gpt-joint-thinking/archive/refs/heads/main.zip)并解压。在包含 `plugin.json` 的仓库根目录打开 PowerShell，核对脚本后运行以下命令。
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\codex\install.ps1

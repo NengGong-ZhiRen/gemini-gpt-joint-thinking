@@ -77,7 +77,7 @@ gemini-gpt-joint-thinking/
 ### 方式一：作为 Antigravity Plugin 安装（推荐）
 
 ```bash
-agy plugin install https://github.com/YouRuiHan/gemini-gpt-joint-thinking
+agy plugin install https://github.com/NengGong-ZhiRen/gemini-gpt-joint-thinking
 ```
 
 或将本仓库放置于本地插件目录：`~/.gemini/config/plugins/gpt-cross-review/`

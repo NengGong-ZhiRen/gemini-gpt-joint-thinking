@@ -1,10 +1,10 @@
 # Codex 主持 · Gemini 外审
 
-**从 Codex 发起评审时，选 `$gemini-cross-review`。** Codex 主持并默认撰写结论，Gemini 通过 Google 官方 Antigravity CLI（`agy`）独立提交意见。若你在反重力里工作，请看 [Antigravity 主持 · GPT 外审](https://github.com/YouRuiHan/gemini-gpt-joint-thinking/blob/main/ANTIGRAVITY.md)。
+**从 Codex 发起评审时，选 `$gemini-cross-review`。** Codex 主持并默认撰写结论，Gemini 通过 Google 官方 Antigravity CLI（`agy`）独立提交意见。若你在反重力里工作，请看 [Antigravity 主持 · GPT 外审](https://github.com/NengGong-ZhiRen/gemini-gpt-joint-thinking/blob/main/ANTIGRAVITY.md)。
 
 新用户请先看[安装步骤](#安装)。下文的相对路径以本指南所在的 `codex/` 目录为准。独立安装包则以解压后含 `install.ps1` 的目录为准。
 
-本版基于 [YouRuiHan/gemini-gpt-joint-thinking v2.1.3 · 63356ed](https://github.com/YouRuiHan/gemini-gpt-joint-thinking/tree/63356ed40e9852a43885c438f183ccb855df27bf) 改写，保留 MIT 许可、领域检查项、轮次清单和执行验收模板。两个方向各有独立的运行目录和清单格式。
+本版基于 [NengGong-ZhiRen/gemini-gpt-joint-thinking v2.1.3 · 63356ed](https://github.com/NengGong-ZhiRen/gemini-gpt-joint-thinking/tree/63356ed40e9852a43885c438f183ccb855df27bf) 改写，保留 MIT 许可、领域检查项、轮次清单和执行验收模板。两个方向各有独立的运行目录和清单格式。
 
 ## 直接这样用
 
