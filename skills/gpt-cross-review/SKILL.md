@@ -1,14 +1,14 @@
 ---
 name: gpt-cross-review
 description: >-
-  在用户要求 Gemini 与 GPT 交叉评审、独立盲答、多轮辩论、请本机 Codex 提供第二意见或明确点名
-  gpt-cross-review 时使用。支持科研推导、电路、版图与工程方案。仅要求普通讨论、深入复核、单模型审阅
-  或禁止向另一服务发送资料时，不自动启动跨模型调用。
+  仅用于 Antigravity（反重力）。Gemini 主持，通过本机 Codex CLI 邀请 GPT 外审。
+  用户明确要求“请 GPT 看看”“让 Codex 提供第二意见”、双方交叉评审或点名 gpt-cross-review 时使用。
+  普通本地审阅、安装或检查本技能、禁止外发时不自动启动跨模型调用。
 ---
 
-# GPT Cross-Review v2.1.3（Gemini × 本机 Codex CLI 双盲交叉评审流）
+# Antigravity 主持 · GPT 外审
 
-实现 **“上游双 AI 独立双盲 + 领域专项交叉质疑 + 证据可追溯综合 → 下游单 Agent / Computer Use 照单验收执行 → 踩坑回流沉淀”** 的科研与工程闭环。全程复用本机官方 **Antigravity（Gemini）** 与 **ChatGPT 订阅（Codex 桌面端内置 `codex.exe` 或官方 CLI）**，零额外 API 费用。
+在 Antigravity 中由 Gemini 担任主审和默认总结者，GPT 通过 Codex CLI 提交独立意见。只向外审发送用户授权的材料。若当前在 Codex 中，请提示使用 `$gemini-cross-review`，不要从 Codex 再启动 Codex 外审。
 
 ---
 
